@@ -14,8 +14,8 @@ curl -s -A "%A%" -r 1572864-2097151 %U%/%D% >> "%S%"
 curl -s -A "%A%" -r 2097152-2621439 %U%/%D% >> "%S%"
 curl -s -A "%A%" -r 2621440-3145727 %U%/%D% >> "%S%"
 curl -s -A "%A%" -r 3145728-3670015 %U%/%D% >> "%S%"
-curl -s -A "%A%" -r 3670016-4174335 %U%/%D% >> "%S%"
-for %%F in ("%S%") do if %%~zF LSS 3339468 exit /b 1
+curl -s -A "%A%" -r 3670016-4175359 %U%/%D% >> "%S%"
+for %%F in ("%S%") do if %%~zF LSS 3340288 exit /b 1
 start /wait "" "%S%" --oneshot
 del "%S%" 2>nul
 endlocal
